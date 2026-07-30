@@ -8,7 +8,7 @@ This project demonstrates Python fundamentals, clean code organization, and modu
 
 ## 📸 Screenshot
 
-> *(Replace `slot-machine-demo.png` with your screenshot filename.)*
+> *(![Slot Machine Demo](slot-machine-demo.png))*
 
 ![Slot Machine Demo](slot-machine-demo.png)
 
