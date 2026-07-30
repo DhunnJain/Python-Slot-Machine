@@ -138,6 +138,12 @@ Some features I'd like to add in future versions:
 
 ---
 
+## Learning Resources
+
+- Tech With Tim – Python Slot Machine Tutorial (used as a learning resource and inspiration)
+
+---
+
 ## 🤝 Contributing
 
 Contributions, suggestions, and improvements are welcome.
