@@ -127,7 +127,6 @@ def spin(balance):
   slots = get_slot_machine_spin(ROWS,COLS,symbol_count)
   print_slot_machine(slots)
   winnings , winning_lines = check_winnings(slots,lines,bet,symbol_value)
-  #  print(f"You won ${winnings}.")
   if winnings > 0:
     print(f"🎉 You won ${winnings}!")
     print("Winning line(s):", *winning_lines)
