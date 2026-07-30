@@ -10,8 +10,6 @@ This project demonstrates Python fundamentals, clean code organization, and modu
 
 > *(![Slot Machine Demo](slot-machine-demo.png))*
 
-![Slot Machine Demo](slot-machine-demo.png)
-
 ---
 
 ## ✨ Features
